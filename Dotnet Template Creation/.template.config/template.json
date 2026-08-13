@@ -1,0 +1,12 @@
+{
+    "author": "authorName",
+    "name": "Template Title",
+    "description": "Here goes the description of the Template",
+    "identity": "authorName.TemplateTitle",
+    "shortName": "short-title",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "Current Solution Name To be replaced with Project Template"
+}
